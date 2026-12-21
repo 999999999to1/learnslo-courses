@@ -1,0 +1,104 @@
+{
+  "format": "slo-catalog",
+  "schema": 1,
+  "version": "2026.12.1",
+  "handbook": {
+    "version": 1,
+    "min_app": "1.0.0",
+    "size": 12252,
+    "sha256": "fcb3488853dc136f4ef39b4baab7f21d4695520f957bd853393d0114f3b4a29d",
+    "url": "handbook-v1.json"
+  },
+  "levels": [
+    {
+      "id": "a1",
+      "title": "基础入门 A1",
+      "subtitle": "初阶生活",
+      "lessons": [
+        "L01",
+        "L02",
+        "L03",
+        "L04",
+        "L05",
+        "L06",
+        "L07"
+      ]
+    },
+    {
+      "id": "a1-plus",
+      "title": "进阶语法专项",
+      "lessons": [
+        "L08",
+        "L09"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "问候与介绍",
+      "title_sl": "Spoznajmo se",
+      "summary": "打招呼，说自己叫什么、从哪里来、住在哪里",
+      "version": 1,
+      "min_app": "1.0.0",
+      "size": 488559,
+      "sha256": "b72146f9d675f6242b6e2a7c3c6687c0b39d851c656505b587f00d90e8c933af",
+      "url": "lessons/L01-v1-b72146f9.zip"
+    },
+    {
+      "id": "L02",
+      "title": "餐厅用餐",
+      "title_sl": "V restavraciji",
+      "summary": "找座位、点餐、说明忌口、买单",
+      "version": 1,
+      "min_app": "1.0.0",
+      "size": 545452,
+      "sha256": "9ef64dc88969c3c6b4c6c76001da538ff5819149b553c23e95de75677542cf6e",
+      "url": "lessons/L02-v1-9ef64dc8.zip"
+    },
+    {
+      "id": "L04",
+      "title": "超市购物",
+      "title_sl": "V trgovini",
+      "summary": "在超市买面包、牛奶，问价格",
+      "version": 1,
+      "min_app": "1.0.0",
+      "size": 375101,
+      "sha256": "2eda4049b760596fd48a0f2016ccd7c530e20f2ae885e84cecbc0475f7f45d07",
+      "url": "lessons/L04-v1-2eda4049.zip"
+    }
+  ],
+  "voice": {
+    "id": "artur",
+    "title": "斯洛文尼亚语男声 Artur",
+    "version": 1,
+    "min_app": "1.0.0",
+    "credit": "语音模型 sl_SI-artur-sloleks-medium（open-slovene-speech）；发音词典改编自 Sloleks 3.1，按 CC BY-SA 4.0 发布",
+    "files": [
+      {
+        "name": "model.onnx",
+        "url": "voice/artur-v1/model.onnx",
+        "size": 63516051,
+        "sha256": "74bd0c9fba03d50aab663243febc2108da0305ce669a257e43f6c9223ea26c55"
+      },
+      {
+        "name": "model.json",
+        "url": "voice/artur-v1/model.json",
+        "size": 5033,
+        "sha256": "a9cf1e03854f83b3233042b5bde00384ecb3d67f482dbd45a6daccc8aae6e298"
+      },
+      {
+        "name": "pron.db",
+        "url": "voice/artur-v1/pron.db.gz",
+        "size": 13494963,
+        "sha256": "16a0526c2681f451f83b26fbf1d0b5bda05b754e135d19f5607cabb79fb9619f"
+      },
+      {
+        "name": "NOTICE.txt",
+        "url": "voice/artur-v1/NOTICE.txt",
+        "size": 6918,
+        "sha256": "45910a70d9714cb4c1b50bf8134096e1facdd8d3b8ea44fd48698a28ed694a4e"
+      }
+    ]
+  }
+}
