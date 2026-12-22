@@ -100,5 +100,38 @@
         "sha256": "45910a70d9714cb4c1b50bf8134096e1facdd8d3b8ea44fd48698a28ed694a4e"
       }
     ]
+  },
+  "translator": {
+    "id": "opus-zls-en",
+    "title": "斯洛文尼亚语 → 英语翻译模型",
+    "version": 1,
+    "min_app": "1.0.0",
+    "credit": "Opus-MT opus-mt-zls-en（赫尔辛基大学），转换为 ONNX 并量化，按 Apache 2.0 发布",
+    "files": [
+      {
+        "name": "encoder.onnx",
+        "url": "translator/opus-zls-en-v1/encoder.onnx",
+        "size": 48974521,
+        "sha256": "ccfec375b270ff3bb2e507cc2ceaa57253dbd1d6b625a4e686a54168317b94b2"
+      },
+      {
+        "name": "decoder.onnx",
+        "url": "translator/opus-zls-en-v1/decoder.onnx",
+        "size": 85482745,
+        "sha256": "993a653a74a02ea36119a113cb8bccc97ef5ac6fbb6fa372ae8a184aa0b3b8bd"
+      },
+      {
+        "name": "tokenizer.json",
+        "url": "translator/opus-zls-en-v1/tokenizer.json.gz",
+        "size": 538591,
+        "sha256": "ba3b19314dfe9906593295a5d63a24c056d733a09129eab4c2e6665e13edf678"
+      },
+      {
+        "name": "NOTICE.txt",
+        "url": "translator/opus-zls-en-v1/NOTICE.txt",
+        "size": 12849,
+        "sha256": "cc8bf4e1aa5cd6155e64645683ca283088af7c90bf04d35973279ecf922e27a0"
+      }
+    ]
   }
 }
