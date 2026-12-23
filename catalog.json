@@ -1,13 +1,13 @@
 {
   "format": "slo-catalog",
   "schema": 1,
-  "version": "2026.12.1",
+  "version": "2026.12.2",
   "handbook": {
-    "version": 2,
+    "version": 3,
     "min_app": "1.0.0",
-    "size": 55700,
-    "sha256": "c098ae8e7fd0edd2882be980fc29922196048ba27be4028b03d94ca39cb8b0b9",
-    "url": "handbook-v2.json"
+    "size": 55999,
+    "sha256": "2ce90b9b073763e116acb13d44fb6ce8bf954ee38a8013231b8240904b8099bd",
+    "url": "handbook-v3.json"
   },
   "levels": [
     {
@@ -57,6 +57,17 @@
       "url": "lessons/L02-v1-9ef64dc8.zip"
     },
     {
+      "id": "L03",
+      "title": "约个时间",
+      "title_sl": "Koliko je ura?",
+      "summary": "说几点钟，约同事下班后喝咖啡",
+      "version": 1,
+      "min_app": "1.0.0",
+      "size": 532875,
+      "sha256": "ef2eb1e227f0553f20028dc43a2981b56de32363c4e0f6c8de7e44ff271b9b64",
+      "url": "lessons/L03-v1-ef2eb1e2.zip"
+    },
+    {
       "id": "L04",
       "title": "超市购物",
       "title_sl": "V trgovini",
@@ -66,6 +77,61 @@
       "size": 375101,
       "sha256": "2eda4049b760596fd48a0f2016ccd7c530e20f2ae885e84cecbc0475f7f45d07",
       "url": "lessons/L04-v1-2eda4049.zip"
+    },
+    {
+      "id": "L05",
+      "title": "问路",
+      "title_sl": "Kje je postaja?",
+      "summary": "在街上问车站在哪里、怎么走、坐几路车",
+      "version": 1,
+      "min_app": "1.0.0",
+      "size": 464720,
+      "sha256": "6f8e1514ac861efb664f590112c864488908bc8c7e19ebabc36ab0437aa1c4b5",
+      "url": "lessons/L05-v1-6f8e1514.zip"
+    },
+    {
+      "id": "L06",
+      "title": "看医生",
+      "title_sl": "Pri zdravniku",
+      "summary": "跟医生说哪里不舒服，听懂一天吃几次药",
+      "version": 1,
+      "min_app": "1.0.0",
+      "size": 455369,
+      "sha256": "3cc08db1a49905c35d596a937aeb3b857012421917ac831a9a8cfe058c163f75",
+      "url": "lessons/L06-v1-3cc08db1.zip"
+    },
+    {
+      "id": "L07",
+      "title": "周末过得怎么样",
+      "title_sl": "Kako je bilo za vikend?",
+      "summary": "周一和同事聊周末去了哪里、做了什么",
+      "version": 1,
+      "min_app": "1.0.0",
+      "size": 442617,
+      "sha256": "45b789dac4529c7770224816835c3aaf2a6485c03603fa18ded4703292dccc9a",
+      "url": "lessons/L07-v1-45b789da.zip"
+    },
+    {
+      "id": "L08",
+      "title": "暑假计划",
+      "title_sl": "Načrti za poletje",
+      "summary": "和邻居聊暑假打算去哪里、要做什么",
+      "version": 1,
+      "min_app": "1.0.0",
+      "size": 401304,
+      "sha256": "fd6d188620d363af36d55937556a8a8bbc968f2fb46b691370ed774679a68ae5",
+      "url": "lessons/L08-v1-fd6d1886.zip"
+    },
+    {
+      "id": "L09",
+      "title": "我们俩去郊游",
+      "title_sl": "Midva greva na izlet",
+      "summary": "两个人一起做事用双数，坐什么车去用 z / s",
+      "version": 1,
+      "min_app": "1.0.0",
+      "size": 385203,
+      "sha256": "dcef91f3452d58a2f608b0c32b57dec84ab3609e466c97bb8b3fb3da26295e71",
+      "url": "lessons/L09-v1-dcef91f3.zip"
     }
   ],
   "voice": {
