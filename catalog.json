@@ -1,7 +1,7 @@
 {
   "format": "slo-catalog",
   "schema": 1,
-  "version": "2026.12.2",
+  "version": "2026.12.3",
   "handbook": {
     "version": 3,
     "min_app": "1.0.0",
@@ -143,25 +143,25 @@
     "files": [
       {
         "name": "model.onnx",
-        "url": "voice/artur-v1/model.onnx",
+        "url": "https://github.com/999999999to1/learnslo-courses/releases/download/voice-artur-v1/model.onnx",
         "size": 63516051,
         "sha256": "74bd0c9fba03d50aab663243febc2108da0305ce669a257e43f6c9223ea26c55"
       },
       {
         "name": "model.json",
-        "url": "voice/artur-v1/model.json",
+        "url": "https://github.com/999999999to1/learnslo-courses/releases/download/voice-artur-v1/model.json",
         "size": 5033,
         "sha256": "a9cf1e03854f83b3233042b5bde00384ecb3d67f482dbd45a6daccc8aae6e298"
       },
       {
         "name": "pron.db",
-        "url": "voice/artur-v1/pron.db.gz",
+        "url": "https://github.com/999999999to1/learnslo-courses/releases/download/voice-artur-v1/pron.db.gz",
         "size": 13494963,
         "sha256": "16a0526c2681f451f83b26fbf1d0b5bda05b754e135d19f5607cabb79fb9619f"
       },
       {
         "name": "NOTICE.txt",
-        "url": "voice/artur-v1/NOTICE.txt",
+        "url": "https://github.com/999999999to1/learnslo-courses/releases/download/voice-artur-v1/NOTICE.txt",
         "size": 6918,
         "sha256": "45910a70d9714cb4c1b50bf8134096e1facdd8d3b8ea44fd48698a28ed694a4e"
       }
@@ -176,25 +176,25 @@
     "files": [
       {
         "name": "encoder.onnx",
-        "url": "translator/opus-zls-en-v1/encoder.onnx",
+        "url": "https://github.com/999999999to1/learnslo-courses/releases/download/translator-opus-zls-en-v1/encoder.onnx",
         "size": 48974521,
         "sha256": "ccfec375b270ff3bb2e507cc2ceaa57253dbd1d6b625a4e686a54168317b94b2"
       },
       {
         "name": "decoder.onnx",
-        "url": "translator/opus-zls-en-v1/decoder.onnx",
+        "url": "https://github.com/999999999to1/learnslo-courses/releases/download/translator-opus-zls-en-v1/decoder.onnx",
         "size": 85482745,
         "sha256": "993a653a74a02ea36119a113cb8bccc97ef5ac6fbb6fa372ae8a184aa0b3b8bd"
       },
       {
         "name": "tokenizer.json",
-        "url": "translator/opus-zls-en-v1/tokenizer.json.gz",
+        "url": "https://github.com/999999999to1/learnslo-courses/releases/download/translator-opus-zls-en-v1/tokenizer.json.gz",
         "size": 538591,
         "sha256": "ba3b19314dfe9906593295a5d63a24c056d733a09129eab4c2e6665e13edf678"
       },
       {
         "name": "NOTICE.txt",
-        "url": "translator/opus-zls-en-v1/NOTICE.txt",
+        "url": "https://github.com/999999999to1/learnslo-courses/releases/download/translator-opus-zls-en-v1/NOTICE.txt",
         "size": 12849,
         "sha256": "cc8bf4e1aa5cd6155e64645683ca283088af7c90bf04d35973279ecf922e27a0"
       }
@@ -209,25 +209,25 @@
     "files": [
       {
         "name": "asr.onnx",
-        "url": "pronunciation/rsdo-asr-v1/asr.onnx.part1",
+        "url": "https://github.com/999999999to1/learnslo-courses/releases/download/pronunciation-rsdo-asr-v1/asr.onnx.part1",
         "size": 90000000,
         "sha256": "7720d4b01ca6e4dac93f33f409b0081153882cdc834c2145cc8c800c485751d7"
       },
       {
         "name": "asr.onnx",
-        "url": "pronunciation/rsdo-asr-v1/asr.onnx.part2",
+        "url": "https://github.com/999999999to1/learnslo-courses/releases/download/pronunciation-rsdo-asr-v1/asr.onnx.part2",
         "size": 63688855,
         "sha256": "5c739bb77748f4b609066212eeb5179d3510f8821bbc560d488a3fd3ac1a32c1"
       },
       {
         "name": "tokenizer.json",
-        "url": "pronunciation/rsdo-asr-v1/tokenizer.json",
+        "url": "https://github.com/999999999to1/learnslo-courses/releases/download/pronunciation-rsdo-asr-v1/tokenizer.json",
         "size": 4568,
         "sha256": "9cfeb1c33036c4a2ae075be14c7446da13b5c36d4335ac71936202092b0dc083"
       },
       {
         "name": "NOTICE.txt",
-        "url": "pronunciation/rsdo-asr-v1/NOTICE.txt",
+        "url": "https://github.com/999999999to1/learnslo-courses/releases/download/pronunciation-rsdo-asr-v1/NOTICE.txt",
         "size": 13170,
         "sha256": "8a3b6c8336a1e6bce9a01ddbf4d3c852c4377f3869feb51a43a5d46b1455433d"
       }
