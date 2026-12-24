@@ -1,19 +1,20 @@
 {
   "format": "slo-catalog",
   "schema": 1,
-  "version": "2026.12.3",
+  "version": "2026.12.4",
   "handbook": {
-    "version": 3,
+    "version": 4,
     "min_app": "1.0.0",
-    "size": 55999,
-    "sha256": "2ce90b9b073763e116acb13d44fb6ce8bf954ee38a8013231b8240904b8099bd",
-    "url": "handbook-v3.json"
+    "size": 60601,
+    "sha256": "f7dc7b9716695a7a02483816d001fb1d2f488a8f7da1b1b887ccd64b9b5070d0",
+    "url": "handbook-v4.json"
   },
   "levels": [
     {
       "id": "a1",
       "title": "基础入门 A1",
       "subtitle": "初阶生活",
+      "cefr": "A1",
       "lessons": [
         "L01",
         "L02",
@@ -27,9 +28,46 @@
     {
       "id": "a1-plus",
       "title": "进阶语法专项",
+      "cefr": "A1",
       "lessons": [
         "L08",
         "L09"
+      ]
+    },
+    {
+      "id": "a2",
+      "title": "初级 A2",
+      "subtitle": "生活自理",
+      "cefr": "A2",
+      "lessons": [
+        "L10",
+        "L11",
+        "L12",
+        "L13"
+      ]
+    },
+    {
+      "id": "b1",
+      "title": "中级 B1",
+      "subtitle": "工作与社交",
+      "cefr": "B1",
+      "lessons": [
+        "L14",
+        "L15",
+        "L16",
+        "L17"
+      ]
+    },
+    {
+      "id": "b2",
+      "title": "中高级 B2",
+      "subtitle": "深入表达",
+      "cefr": "B2",
+      "lessons": [
+        "L18",
+        "L19",
+        "L20",
+        "L21"
       ]
     }
   ],
@@ -132,6 +170,138 @@
       "size": 385203,
       "sha256": "dcef91f3452d58a2f608b0c32b57dec84ab3609e466c97bb8b3fb3da26295e71",
       "url": "lessons/L09-v1-dcef91f3.zip"
+    },
+    {
+      "id": "L10",
+      "title": "租房子",
+      "title_sl": "Iščem stanovanje",
+      "summary": "打电话问房东房租、押金，约时间看房",
+      "version": 1,
+      "min_app": "1.0.0",
+      "size": 529837,
+      "sha256": "d6f0a2e07c0afd4c0b70f018c887d24b46db8b1bdaf63032a55a427e973a8d57",
+      "url": "lessons/L10-v1-d6f0a2e0.zip"
+    },
+    {
+      "id": "L11",
+      "title": "在邮局寄包裹",
+      "title_sl": "Na pošti",
+      "summary": "往中国寄包裹：称重、填单、选普通邮件还是快递",
+      "version": 1,
+      "min_app": "1.0.0",
+      "size": 497443,
+      "sha256": "01b88bb51a37ec4fe39c6bfa9e0a95b3fbf1290b6d35a53b7ede7b541f183337",
+      "url": "lessons/L11-v1-01b88bb5.zip"
+    },
+    {
+      "id": "L12",
+      "title": "在行政单位延长居留",
+      "title_sl": "Na upravni enoti",
+      "summary": "去行政单位延长居留许可：要带什么材料、期限和办理时间",
+      "version": 1,
+      "min_app": "1.0.0",
+      "size": 558951,
+      "sha256": "8ae4c979c72c86811fd30f6ca187df452373756748d4ac7769de0d6b90c2cb42",
+      "url": "lessons/L12-v1-8ae4c979.zip"
+    },
+    {
+      "id": "L13",
+      "title": "和邻居聊孩子",
+      "title_sl": "Pogovor s sosedo",
+      "summary": "在楼道里和邻居聊孩子上学：谁更大、谁学得最好",
+      "version": 1,
+      "min_app": "1.0.0",
+      "size": 475997,
+      "sha256": "ce832bb47e62e697c4ec578672fd0eda06e1f2db5680e07ba27e8ae3a5e4a09c",
+      "url": "lessons/L13-v1-ce832bb4.zip"
+    },
+    {
+      "id": "L14",
+      "title": "求职面试",
+      "title_sl": "Razgovor za službo",
+      "summary": "去软件公司面试：介绍经历、说明为什么来、约定上班时间",
+      "version": 1,
+      "min_app": "1.0.0",
+      "size": 590591,
+      "sha256": "3fa9997a2c0742224b924ceeba5a6fdb149ddd0746ff794bf44839baaec15ee8",
+      "url": "lessons/L14-v1-3fa9997a.zip"
+    },
+    {
+      "id": "L15",
+      "title": "家长会",
+      "title_sl": "Roditeljski sestanek",
+      "summary": "和班主任聊孩子在学校的情况：成绩、朋友、课后活动",
+      "version": 1,
+      "min_app": "1.0.0",
+      "size": 547191,
+      "sha256": "acc51ebd58785b99d3f1fd35bde27ba8e32f18f0f4fcd065556469a0283eb9d1",
+      "url": "lessons/L15-v1-acc51ebd.zip"
+    },
+    {
+      "id": "L16",
+      "title": "我来斯洛文尼亚的路",
+      "title_sl": "Moja pot v Slovenijo",
+      "summary": "一位中国女士讲她来斯洛文尼亚五年的经历",
+      "version": 1,
+      "min_app": "1.0.0",
+      "size": 502008,
+      "sha256": "ac7d02739483b8ef376f92b7e60548d3564e966b9517304b2e8ebb1e018c104c",
+      "url": "lessons/L16-v1-ac7d0273.zip"
+    },
+    {
+      "id": "L17",
+      "title": "投诉退货",
+      "title_sl": "Reklamacija",
+      "summary": "新买的吸尘器坏了，去店里要求换货或退款",
+      "version": 1,
+      "min_app": "1.0.0",
+      "size": 509165,
+      "sha256": "eefc51aa8dc76b09fa39273c7e41994ef8e9750c4ca46f195131f936f1e22a2f",
+      "url": "lessons/L17-v1-eefc51aa.zip"
+    },
+    {
+      "id": "L18",
+      "title": "聊生活成本",
+      "title_sl": "Draginja",
+      "summary": "和同事聊物价、电费和新的税法，学习被动态和长句",
+      "version": 1,
+      "min_app": "1.0.0",
+      "size": 574397,
+      "sha256": "767228c189c9437f915add06060a66ff9bb2b18c3b8e9191209a1f40e9175260",
+      "url": "lessons/L18-v1-767228c1.zip"
+    },
+    {
+      "id": "L19",
+      "title": "工作会议",
+      "title_sl": "Na sestanku",
+      "summary": "项目延期，在会上转述客户的话、讨论原因和下一步",
+      "version": 1,
+      "min_app": "1.0.0",
+      "size": 534495,
+      "sha256": "b4a1379fce8bbc221616855df6a80b8c5874266408a1889e04b7e01f9a43e8b1",
+      "url": "lessons/L19-v1-b4a1379f.zip"
+    },
+    {
+      "id": "L20",
+      "title": "普雷舍伦节",
+      "title_sl": "Prešernov dan",
+      "summary": "一篇介绍斯洛文尼亚文化节的短文：诗人普雷舍伦和国歌",
+      "version": 1,
+      "min_app": "1.0.0",
+      "size": 534993,
+      "sha256": "f5dd84fad9ebb9af0f3a388ae22412055aea972e2bf8533dee752d04a4d674aa",
+      "url": "lessons/L20-v1-f5dd84fa.zip"
+    },
+    {
+      "id": "L21",
+      "title": "写正式邮件",
+      "title_sl": "Uradno elektronsko sporočilo",
+      "summary": "暖气坏了两周，给物业公司写一封正式的投诉邮件",
+      "version": 1,
+      "min_app": "1.0.0",
+      "size": 553903,
+      "sha256": "fbe260f9b2376a0380eb4dc3b3a1cd3127aa178bda805aa5282be1cef472ab0b",
+      "url": "lessons/L21-v1-fbe260f9.zip"
     }
   ],
   "voice": {
